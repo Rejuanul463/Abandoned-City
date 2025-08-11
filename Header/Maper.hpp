@@ -1,0 +1,10 @@
+#pragma once
+#include<SFML/Graphics.hpp>
+#include "Entity.hpp"
+#include "Box.hpp"
+
+class Maper : public Entity{
+public:
+    Maper(float X,float Y,float W,float H,sf::Texture& t);
+};
+

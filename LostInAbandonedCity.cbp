@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="LostInAbandonedCity" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/LostInAbandonedCity" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="C:/SFML-2.5.1/include" />
+					<Add directory="Header" />
+				</Compiler>
+				<Linker>
+					<Add library="sfml-window" />
+					<Add library="sfml-graphics" />
+					<Add library="sfml-audio" />
+					<Add library="sfml-system" />
+					<Add library="sfml-network" />
+					<Add directory="C:/SFML-2.5.1/lib" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/LostInAbandonedCity" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="Header" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="Boat.cpp" />
+		<Unit filename="Bomb.cpp" />
+		<Unit filename="Header/Bbox.hpp" />
+		<Unit filename="Header/Boat.hpp" />
+		<Unit filename="Header/Bomb.hpp" />
+		<Unit filename="Header/BombBox.hpp" />
+		<Unit filename="Header/Box.hpp" />
+		<Unit filename="Header/Entity.hpp" />
+		<Unit filename="Header/Hbox.hpp" />
+		<Unit filename="Header/Hpress.hpp" />
+		<Unit filename="Header/Maper.hpp" />
+		<Unit filename="Header/Player.hpp" />
+		<Unit filename="Header/Rbox.hpp" />
+		<Unit filename="Header/Riv.hpp" />
+		<Unit filename="Header/Rshooter.hpp" />
+		<Unit filename="Header/Sarea.hpp" />
+		<Unit filename="Header/Tbox.hpp" />
+		<Unit filename="Header/pintrap.hpp" />
+		<Unit filename="Header/spider.hpp" />
+		<Unit filename="Hpress.cpp" />
+		<Unit filename="Maper.cpp" />
+		<Unit filename="Player.cpp" />
+		<Unit filename="Riv.cpp" />
+		<Unit filename="main.cpp" />
+		<Unit filename="pintrap.cpp" />
+		<Unit filename="spider.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
